@@ -1,0 +1,6 @@
+{
+  "name": "Aayush Integrated Clinic & Diagnostics — Maharashtra CEA Compliant Prototype",
+  "description": "Light-theme trilingual (English, Marathi, Hindi) clinic and diagnostic website prototype compliant with the Maharashtra Clinical Establishments (Registration and Regulation) Bill, 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
