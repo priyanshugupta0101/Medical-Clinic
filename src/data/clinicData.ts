@@ -12,6 +12,65 @@ export const HERO_CLINIC_IMAGE =
   '/src/assets/images/hero_clinic_interior_1798403852504.jpg';
 export const LAB_SUITE_IMAGE =
   '/src/assets/images/lab_diagnostics_suite_1798403853489.jpg';
+export const CONSULTATION_ROOM_IMAGE =
+  '/src/assets/images/clinic_consultation_room_1798655506907.jpg';
+export const DAYCARE_BAY_IMAGE =
+  '/src/assets/images/clinic_daycare_bay_1798655506741.jpg';
+
+export interface GalleryPhoto {
+  id: string;
+  src: string;
+  alt: string;
+  title: TrilingualText;
+  category: TrilingualText;
+}
+
+export const GALLERY_PHOTOS: GalleryPhoto[] = [
+  {
+    id: 'gal-reception',
+    src: HERO_CLINIC_IMAGE,
+    alt: 'Aayush Clinic sunlit reception and patient waiting hall in Pune',
+    title: {
+      en: 'Reception & Waiting Wing',
+      hi: 'रिसेप्शन और प्रतीक्षा कक्ष',
+      mr: 'स्वागत व प्रतीक्षा कक्ष',
+    },
+    category: { en: 'Reception', hi: 'रिसेप्शन', mr: 'स्वागत कक्ष' },
+  },
+  {
+    id: 'gal-consult',
+    src: CONSULTATION_ROOM_IMAGE,
+    alt: 'Bright doctor consultation room with desk and examination couch',
+    title: {
+      en: 'Consultation Room',
+      hi: 'परामर्श कक्ष',
+      mr: 'डॉक्टर सल्ला कक्ष',
+    },
+    category: { en: 'OPD Suite', hi: 'ओपीडी कक्ष', mr: 'ओपीडी कक्ष' },
+  },
+  {
+    id: 'gal-lab',
+    src: LAB_SUITE_IMAGE,
+    alt: 'Automated in-house pathology and blood diagnostic laboratory',
+    title: {
+      en: 'Pathology & Lab Suite',
+      hi: 'पैथोलॉजी और लैब कक्ष',
+      mr: 'पॅथॉलॉजी व लॅब',
+    },
+    category: { en: 'Diagnostics', hi: 'जाँच लैब', mr: 'निदान लॅब' },
+  },
+  {
+    id: 'gal-daycare',
+    src: DAYCARE_BAY_IMAGE,
+    alt: 'Modern monitored outpatient day-care and IV therapy beds',
+    title: {
+      en: 'Day-Care & IV Bay',
+      hi: 'डे-केयर और IV कक्ष',
+      mr: 'डे-केअर व उपचार कक्ष',
+    },
+    category: { en: 'Day-Care', hi: 'डे-केयर', mr: 'डे-केअर' },
+  },
+];
 
 export const LANGUAGE_LABELS: Record<'en' | 'hi' | 'mr', string> = {
   en: 'English',
@@ -173,63 +232,63 @@ export const TRUST_PILLARS = [
 export const CLINIC_SERVICES: ClinicService[] = [
   {
     id: 'srv-opd',
-    title: { en: 'General & Diabetes Care', hi: 'सामान्य एवं मधुमेह देखभाल', mr: 'सामान्य व मधुमेह उपचार' },
+    title: { en: 'OPD Consultation', hi: 'ओपीडी परामर्श', mr: 'ओपीडी सल्ला' },
     description: {
-      en: 'Comprehensive physician consultations for chronic lifestyle conditions, fevers, and adult preventive medicine.',
-      hi: 'मधुमेह, रक्तचाप, बुखार और वयस्क निवारक चिकित्सा के लिए विशेषज्ञ परामर्श।',
-      mr: 'मधुमेह, रक्तदाब, ताप आणि प्रौढ आरोग्य तपासणीसाठी तज्ज्ञ डॉक्टर सल्ला.',
+      en: 'Fever, BP & diabetes',
+      hi: 'बुखार, बीपी व मधुमेह',
+      mr: 'ताप, बीपी व मधुमेह',
     },
-    meta: { en: 'OPD ₹350 – ₹800', hi: 'ओपीडी ₹350 – ₹800', mr: 'ओपीडी ₹३५० – ₹८००' },
+    meta: { en: '₹350 – ₹800', hi: '₹350 – ₹800', mr: '₹३५० – ₹८००' },
   },
   {
     id: 'srv-lab',
-    title: { en: 'Pathology & Blood Lab', hi: 'पैथोलॉजी एवं रक्त जाँच', mr: 'पॅथॉलॉजी व रक्त तपासणी' },
+    title: { en: 'Blood & Lab Tests', hi: 'रक्त व लैब जाँच', mr: 'रक्त व लॅब तपासणी' },
     description: {
-      en: 'Automated CBC, HbA1c, lipid, thyroid, liver, and kidney panels verified by an MD Pathologist.',
-      hi: 'एमडी पैथोलॉजिस्ट द्वारा सत्यापित सीबीसी, एचबीए1सी, लिपिड, थायरॉइड और लिवर-किडनी पैनल।',
-      mr: 'एमडी पॅथॉलॉजिस्टकडून प्रमाणित सीबीसी, एचबीए१सी, लिपिड, थायरॉईड आणि लिव्हर-किडनी चाचण्या.',
+      en: 'Same-day reports',
+      hi: 'उसी दिन रिपोर्ट',
+      mr: 'त्याच दिवशी अहवाल',
     },
-    meta: { en: 'Reports in 4–6 hrs', hi: '4–6 घंटे में रिपोर्ट', mr: '४–६ तासांत अहवाल' },
+    meta: { en: '4–6 hrs', hi: '4–6 घंटे', mr: '४–६ तास' },
   },
   {
     id: 'srv-cardiac',
-    title: { en: 'ECG, X-Ray & Ultrasound', hi: 'ईसीजी, एक्स-रे एवं सोनोग्राफी', mr: 'ईसीजी, एक्स-रे व सोनोग्राफी' },
+    title: { en: 'ECG & X-Ray', hi: 'ईसीजी व एक्स-रे', mr: 'ईसीजी व एक्स-रे' },
     description: {
-      en: '12-lead digital ECG, low-dose chest X-ray, and PCPNDT-registered ultrasonography with rapid film release.',
-      hi: '12-लीड डिजिटल ईसीजी, कम विकिरण एक्स-रे और PCPNDT पंजीकृत अल्ट्रासोनोग्राफी।',
-      mr: '१२-लीड डिजिटल ईसीजी, कमी रेडिएशन एक्स-रे आणि PCPNDT नोंदणीकृत सोनोग्राफी.',
+      en: 'Digital imaging',
+      hi: 'डिजिटल इमेजिंग',
+      mr: 'डिजिटल इमेजिंग',
     },
-    meta: { en: 'Immediate film & PDF', hi: 'तत्काल फिल्म व पीडीएफ', mr: 'तात्काळ फिल्म व पीडीएफ' },
+    meta: { en: 'Instant report', hi: 'तत्काल रिपोर्ट', mr: 'तात्काळ अहवाल' },
   },
   {
     id: 'srv-daycare',
-    title: { en: 'Day-Care & IV Therapy', hi: 'डे-केयर एवं IV उपचार', mr: 'डे-केयर व सलाईन उपचार' },
+    title: { en: 'Day-Care & IV', hi: 'डे-केयर व IV', mr: 'डे-केअर व सलाईन' },
     description: {
-      en: '6 monitored day-care beds for IV hydration, nebulization, wound dressing, and acute symptom stabilization.',
-      hi: 'IV हाइड्रेशन, नेबुलाइजेशन और घाव ड्रेसिंग के लिए 6 निगरानी वाले डे-केयर बेड।',
-      mr: 'सलाईन, नेब्युलायझेशन आणि ड्रेसिंगसाठी ६ डे-केअर बेड्स.',
+      en: '6 monitored beds',
+      hi: '6 डे-केयर बेड',
+      mr: '६ डे-केअर बेड्स',
     },
-    meta: { en: '6 Monitored Beds', hi: '6 डे-केयर बेड', mr: '६ डे-केअर बेड्स' },
+    meta: { en: '6 Beds', hi: '6 बेड', mr: '६ बेड्स' },
   },
   {
     id: 'srv-home',
-    title: { en: 'Home Sample Collection', hi: 'होम सैंपल कलेक्शन', mr: 'घरपोच नमुना संकलन' },
+    title: { en: 'Home Collection', hi: 'होम कलेक्शन', mr: 'घरपोच तपासणी' },
     description: {
-      en: 'Morning phlebotomy visits at your doorstep for senior citizens and fasting blood sugar or lipid checks.',
-      hi: 'वरिष्ठ नागरिकों और खाली पेट रक्त जाँच के लिए सुबह घर पर सैंपल संग्रह।',
-      mr: 'ज्येष्ठ नागरिकांसाठी व उपाशीपोटी रक्त तपासणीसाठी सकाळी घरपोच सेवा.',
+      en: 'Doorstep sample pickup',
+      hi: 'घर से सैंपल संग्रह',
+      mr: 'घरपोच नमुना संकलन',
     },
-    meta: { en: 'Starts 7:30 am', hi: 'सुबह 7:30 से', mr: 'सकाळी ७:३० पासून' },
+    meta: { en: 'From 7:30 am', hi: 'सुबह 7:30 से', mr: 'सकाळी ७:३० पासून' },
   },
   {
     id: 'srv-pkg',
-    title: { en: 'Preventive Health Packages', hi: 'निवारक स्वास्थ्य पैकेज', mr: 'प्रतिबंधात्मक आरोग्य पॅकेजेस' },
+    title: { en: 'Health Checkups', hi: 'स्वास्थ्य पैकेज', mr: 'आरोग्य पॅकेजेस' },
     description: {
-      en: 'Annual 42-parameter metabolic, thyroid, and cardiac screening bundled with a physician consultation.',
-      hi: 'डॉक्टर परामर्श के साथ वार्षिक 42-पैरामीटर मेटाबॉलिक, थायरॉइड और हृदय जाँच पैकेज।',
-      mr: 'डॉक्टरांच्या सल्ल्यासह ४२ घटकांची वार्षिक संपूर्ण आरोग्य तपासणी.',
+      en: 'Full body panels',
+      hi: 'पूर्ण शरीर जाँच',
+      mr: 'संपूर्ण शरीर तपासणी',
     },
-    meta: { en: 'Package ₹1,850', hi: 'पैकेज ₹1,850', mr: 'पॅकेज ₹१,८५०' },
+    meta: { en: 'From ₹1,850', hi: '₹1,850 से', mr: '₹१,८५० पासून' },
   },
 ];
 

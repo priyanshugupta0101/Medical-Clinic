@@ -7,9 +7,11 @@ import { useState } from 'react';
 import { AboutSection } from './components/AboutSection';
 import { AppointmentSection } from './components/AppointmentSection';
 import { ClinicFooter } from './components/ClinicFooter';
+import { ClinicProvidesSection } from './components/ClinicProvidesSection';
 import { DoctorProfileModal } from './components/DoctorProfileModal';
 import { DoctorsSection } from './components/DoctorsSection';
 import { FaqSection } from './components/FaqSection';
+import { GallerySection } from './components/GallerySection';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
 import { RateCardSection } from './components/RateCardSection';
@@ -55,6 +57,8 @@ export default function App() {
           onRatesClick={() => scrollToSection('rates')}
         />
 
+        <ClinicProvidesSection language={language} />
+
         <RateCardSection
           language={language}
           onLanguageChange={setLanguage}
@@ -67,7 +71,12 @@ export default function App() {
 
         <ReviewsSection language={language} />
 
-        <AboutSection language={language} />
+        <AboutSection
+          language={language}
+          onViewGalleryClick={() => scrollToSection('gallery')}
+        />
+
+        <GallerySection language={language} />
 
         <FaqSection language={language} />
 

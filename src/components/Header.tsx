@@ -11,11 +11,14 @@ interface HeaderProps {
 export function Header({ language, onBookClick }: HeaderProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  const galleryLabel = { en: 'Gallery', hi: 'गैलरी', mr: 'गॅलरी' };
+
   const navItems = [
     { href: '#services', label: UI_COPY.nav.services[language] },
     { href: '#rates', label: UI_COPY.nav.rates[language] },
     { href: '#doctors', label: UI_COPY.nav.doctors[language] },
     { href: '#about', label: UI_COPY.nav.about[language] },
+    { href: '#gallery', label: galleryLabel[language] },
     { href: '#faq', label: UI_COPY.nav.faq[language] },
   ];
 

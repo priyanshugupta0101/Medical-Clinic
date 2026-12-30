@@ -87,6 +87,11 @@ export function ClinicFooter({ language }: ClinicFooterProps) {
               </a>
             </li>
             <li>
+              <a href="#gallery" className="hover:text-white transition-colors">
+                {language === 'hi' ? 'गैलरी' : language === 'mr' ? 'गॅलरी' : 'Gallery'}
+              </a>
+            </li>
+            <li>
               <a href="#faq" className="hover:text-white transition-colors">
                 {UI_COPY.nav.faq[language]}
               </a>
