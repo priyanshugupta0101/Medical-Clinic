@@ -77,21 +77,29 @@ export function GallerySection({ language }: GallerySectionProps) {
           </button>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-          {GALLERY_PHOTOS.map((photo, idx) => {
+      </div>
+
+      <div className="gallery-marquee-wrap overflow-hidden py-2">
+        <div className="gallery-marquee-track gap-4 sm:gap-5 pr-4 sm:pr-5">
+          {[...GALLERY_PHOTOS, ...GALLERY_PHOTOS].map((photo, idx) => {
+            const realIndex = idx % GALLERY_PHOTOS.length;
+            const isDuplicate = idx >= GALLERY_PHOTOS.length;
             const hasFailed = failedIds[photo.id];
             return (
               <button
-                key={photo.id}
+                key={`${photo.id}-${idx}`}
                 type="button"
-                onClick={() => setActivePhotoIndex(idx)}
-                className="group text-left rounded-[20px] bg-white border border-[#E5ECFD] overflow-hidden hover:border-[#0145F0]/50 transition-all cursor-pointer shadow-xs hover:shadow-md"
+                tabIndex={isDuplicate ? -1 : 0}
+                aria-hidden={isDuplicate ? true : undefined}
+                onClick={() => setActivePhotoIndex(realIndex)}
+                className="group shrink-0 w-[78vw] max-w-[320px] sm:w-[340px] text-left rounded-[20px] bg-white border border-[#E5ECFD] overflow-hidden hover:border-[#0145F0]/50 transition-colors cursor-pointer"
               >
                 <div className="aspect-[4/3] w-full overflow-hidden bg-[#E8EEFF]">
                   {!hasFailed ? (
                     <img
                       src={photo.src}
                       alt={photo.alt}
+                      draggable={false}
                       className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                       referrerPolicy="no-referrer"
                       onError={() =>

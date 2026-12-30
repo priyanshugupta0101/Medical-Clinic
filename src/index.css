@@ -40,37 +40,29 @@
     scrollbar-width: none;
   }
 
-  .marquee-fade-mask {
-    -webkit-mask-image: linear-gradient(
-      to right,
-      transparent 0%,
-      black 16%,
-      black 84%,
-      transparent 100%
-    );
-    mask-image: linear-gradient(
-      to right,
-      transparent 0%,
-      black 16%,
-      black 84%,
-      transparent 100%
-    );
-  }
-
   .reviews-marquee-track {
     display: flex;
     width: max-content;
-    animation: reviews-marquee 30s linear infinite;
+    animation: marquee-scroll 30s linear infinite;
+    will-change: transform;
+  }
+
+  .gallery-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-scroll 34s linear infinite;
     will-change: transform;
   }
 
   .reviews-marquee-wrap:hover .reviews-marquee-track,
-  .reviews-marquee-wrap:focus-within .reviews-marquee-track {
+  .reviews-marquee-wrap:focus-within .reviews-marquee-track,
+  .gallery-marquee-wrap:hover .gallery-marquee-track,
+  .gallery-marquee-wrap:focus-within .gallery-marquee-track {
     animation-play-state: paused;
   }
 }
 
-@keyframes reviews-marquee {
+@keyframes marquee-scroll {
   0% {
     transform: translate3d(0, 0, 0);
   }
@@ -80,7 +72,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reviews-marquee-track {
+  .reviews-marquee-track,
+  .gallery-marquee-track {
     animation: none;
   }
 }

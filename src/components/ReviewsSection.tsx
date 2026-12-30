@@ -72,7 +72,7 @@ export function ReviewsSection({ language }: ReviewsSectionProps) {
         </div>
       </div>
 
-      <div className="reviews-marquee-wrap marquee-fade-mask overflow-hidden py-3">
+      <div className="reviews-marquee-wrap overflow-hidden py-3">
         <div className="reviews-marquee-track gap-5 sm:gap-6 pr-5 sm:pr-6">
           {marqueeItems.map((review, idx) => {
             const theme =
@@ -85,7 +85,7 @@ export function ReviewsSection({ language }: ReviewsSectionProps) {
               <article
                 key={`${review.id}-${idx}`}
                 aria-hidden={isDuplicate ? true : undefined}
-                className={`shrink-0 w-[82vw] max-w-[340px] sm:w-[370px] rounded-[24px] border p-6 sm:p-7 flex flex-col justify-between min-h-[240px] shadow-[0_18px_40px_-18px_rgba(1,17,57,0.45)] ${theme.surface}`}
+                className={`shrink-0 w-[82vw] max-w-[340px] sm:w-[370px] rounded-[24px] border p-6 sm:p-7 flex flex-col justify-between min-h-[240px] ${theme.surface}`}
               >
                 <div>
                   <div
