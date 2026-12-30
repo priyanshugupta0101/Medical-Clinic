@@ -45,19 +45,19 @@ export function DoctorProfileModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-[#011139]/60 backdrop-blur-xs flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-[#011139]/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5"
       role="dialog"
       aria-modal="true"
       aria-labelledby="doctor-modal-title"
       onClick={onClose}
     >
       <div
-        className="bg-white rounded-3xl border border-[#E5ECFD] max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-xl"
+        className="bg-white rounded-3xl border border-[#E5ECFD] max-w-xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-6 border-b border-[#E5ECFD] flex items-start justify-between gap-4">
+        <div className="px-5 py-4 sm:px-6 sm:py-5 border-b border-[#E5ECFD] flex items-start justify-between gap-4 shrink-0 bg-white">
           <div className="flex items-center gap-4">
-            <div className="w-20 h-20 rounded-2xl overflow-hidden bg-[#F5F7FC] border border-[#E5ECFD] shrink-0">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden bg-[#F5F7FC] border border-[#E5ECFD] shrink-0">
               {!imgError ? (
                 <img
                   src={doctor.photoUrl}
@@ -76,7 +76,7 @@ export function DoctorProfileModal({
             <div>
               <h3
                 id="doctor-modal-title"
-                className="text-xl font-bold text-[#011139]"
+                className="text-lg sm:text-xl font-bold text-[#011139]"
               >
                 {doctor.name[language]}
               </h3>
@@ -97,7 +97,7 @@ export function DoctorProfileModal({
           </button>
         </div>
 
-        <div className="p-6 space-y-6">
+        <div className="px-5 py-4 sm:px-6 sm:py-5 space-y-4 overflow-y-auto">
           <div className="grid grid-cols-3 gap-3">
             <div className="rounded-2xl bg-[#F5F7FC] border border-[#E5ECFD] p-3.5 text-center">
               <p className="font-mono tabular-nums text-lg font-bold text-[#011139]">

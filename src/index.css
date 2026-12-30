@@ -39,4 +39,49 @@
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
+
+  .marquee-fade-mask {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 16%,
+      black 84%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 16%,
+      black 84%,
+      transparent 100%
+    );
+  }
+
+  .reviews-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: reviews-marquee 30s linear infinite;
+    will-change: transform;
+  }
+
+  .reviews-marquee-wrap:hover .reviews-marquee-track,
+  .reviews-marquee-wrap:focus-within .reviews-marquee-track {
+    animation-play-state: paused;
+  }
 }
+
+@keyframes reviews-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews-marquee-track {
+    animation: none;
+  }
+}
+
