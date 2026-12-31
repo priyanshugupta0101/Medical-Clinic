@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Montserrat", "Noto Sans Devanagari", system-ui, sans-serif;
-  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Lora", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "DM Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
@@ -14,8 +14,15 @@
     color: #011139;
   }
 
-  h1, h2, h3, h4 {
+  h1, h2 {
     font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  h3, h4 {
+    font-family: var(--font-sans);
+    letter-spacing: -0.012em;
     text-wrap: balance;
   }
 }

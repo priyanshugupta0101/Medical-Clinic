@@ -44,7 +44,7 @@ export function HeroSection({
           <Star className="w-4 h-4 sm:w-5 sm:h-5 fill-[#0145F0]" />
         </div>
         <div className="min-w-0">
-          <p className="text-sm sm:text-lg font-bold text-[#011139] font-mono tabular-nums leading-none">
+          <p className="text-sm sm:text-lg font-bold text-[#011139] tabular-nums leading-none">
             {copy.patientsVal}
           </p>
           <p className="text-[11px] sm:text-xs text-[#4B5563] mt-1 leading-tight truncate">
@@ -58,7 +58,7 @@ export function HeroSection({
           <Clock className="w-4 h-4 sm:w-5 sm:h-5" />
         </div>
         <div className="min-w-0">
-          <p className="text-sm sm:text-lg font-bold text-[#011139] font-mono tabular-nums leading-none">
+          <p className="text-sm sm:text-lg font-bold text-[#011139] tabular-nums leading-none">
             {copy.supportVal}
           </p>
           <p className="text-[11px] sm:text-xs text-[#4B5563] mt-1 leading-tight truncate">

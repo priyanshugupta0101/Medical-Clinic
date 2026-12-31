@@ -196,14 +196,14 @@ export function RateCardSection({
                 className="px-5 sm:px-7 py-4 sm:py-5 flex items-center justify-between gap-4 sm:grid sm:grid-cols-12 hover:bg-[#F8FAFF] transition-colors"
               >
                 <div className="min-w-0 sm:contents">
-                  <div className="hidden sm:block sm:col-span-2 font-mono text-xs font-semibold text-[#0145F0]">
+                  <div className="hidden sm:block sm:col-span-2 text-xs font-semibold text-[#0145F0]">
                     {item.code}
                   </div>
                   <div className="sm:col-span-6 text-[15px] sm:text-base font-semibold text-[#011139] leading-snug">
                     {item.name[language]}
                   </div>
                   <div className="flex items-center gap-2 mt-1 sm:mt-0 sm:col-span-2 text-xs sm:text-sm text-[#4B5563]">
-                    <span className="sm:hidden font-mono text-[11px] font-semibold text-[#0145F0]">
+                    <span className="sm:hidden text-[11px] font-semibold text-[#0145F0]">
                       {item.code}
                     </span>
                     <span className="sm:hidden text-[#CCD0FF]" aria-hidden="true">
@@ -213,7 +213,7 @@ export function RateCardSection({
                   </div>
                 </div>
                 <div className="shrink-0 sm:col-span-2 sm:text-right">
-                  <span className="inline-block font-mono tabular-nums text-base sm:text-lg font-bold text-[#011139]">
+                  <span className="inline-block tabular-nums text-base sm:text-lg font-bold text-[#011139]">
                     ₹{item.rateInr.toLocaleString('en-IN')}
                   </span>
                 </div>
@@ -224,11 +224,11 @@ export function RateCardSection({
           <div className="px-5 sm:px-7 py-4 bg-[#F8FAFF] border-t border-[#E2EAFA] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <p className="text-xs sm:text-sm text-[#4B5563]">
               {copy.showingPrefix[language]}{' '}
-              <span className="font-mono font-semibold text-[#011139]">
+              <span className="font-semibold text-[#011139]">
                 {previewItems.length}
               </span>{' '}
               {copy.ofLabel[language]}{' '}
-              <span className="font-mono font-semibold text-[#011139]">
+              <span className="font-semibold text-[#011139]">
                 {RATE_ITEMS.length}
               </span>{' '}
               {copy.servicesLabel[language]}
@@ -352,7 +352,7 @@ export function RateCardSection({
                       }`}
                     >
                       {CATEGORY_LABELS[cat][language]}{' '}
-                      <span className="opacity-70 font-mono text-[11px]">
+                      <span className="opacity-70 text-[11px]">
                         ({count})
                       </span>
                     </button>
@@ -381,14 +381,14 @@ export function RateCardSection({
                       className="px-5 sm:px-7 py-4 flex items-center justify-between gap-4 sm:grid sm:grid-cols-12 hover:bg-[#F8FAFF] transition-colors"
                     >
                       <div className="min-w-0 sm:contents">
-                        <div className="hidden sm:block sm:col-span-2 font-mono text-xs font-semibold text-[#0145F0]">
+                        <div className="hidden sm:block sm:col-span-2 text-xs font-semibold text-[#0145F0]">
                           {item.code}
                         </div>
                         <div className="sm:col-span-6 text-[15px] sm:text-base font-semibold text-[#011139] leading-snug">
                           {item.name[language]}
                         </div>
                         <div className="flex items-center gap-2 mt-1 sm:mt-0 sm:col-span-2 text-xs sm:text-sm text-[#4B5563]">
-                          <span className="sm:hidden font-mono text-[11px] font-semibold text-[#0145F0]">
+                          <span className="sm:hidden text-[11px] font-semibold text-[#0145F0]">
                             {item.code}
                           </span>
                           <span
@@ -400,7 +400,7 @@ export function RateCardSection({
                           <span>{item.turnaround[language]}</span>
                         </div>
                       </div>
-                      <div className="shrink-0 sm:col-span-2 sm:text-right font-mono tabular-nums text-base font-bold text-[#011139]">
+                      <div className="shrink-0 sm:col-span-2 sm:text-right tabular-nums text-base font-bold text-[#011139]">
                         ₹{item.rateInr.toLocaleString('en-IN')}
                       </div>
                     </li>

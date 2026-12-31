@@ -173,7 +173,7 @@ export function AppointmentSection({
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#CCD0FF] shrink-0" />
-                <span className="font-mono">{CLINIC_INFO.phone}</span>
+                <span className="tabular-nums">{CLINIC_INFO.phone}</span>
               </div>
             </div>
           </div>
@@ -190,7 +190,7 @@ export function AppointmentSection({
                     <h3 className="text-xl font-bold text-[#011139]">
                       {copy.confirmedTitle[language]}
                     </h3>
-                    <p className="font-mono text-sm font-semibold text-[#0145F0] mt-1">
+                    <p className="text-sm font-semibold text-[#0145F0] mt-1">
                       Ref: {bookingRef}
                     </p>
                   </div>
@@ -216,14 +216,14 @@ export function AppointmentSection({
                     </div>
                     <div className="flex justify-between gap-4">
                       <span className="text-[#4B5563]">Schedule</span>
-                      <span className="font-semibold text-[#011139] font-mono">
+                      <span className="font-semibold text-[#011139]">
                         {activeDay.weekday}, {activeDay.dayNum} {activeDay.monthLabel}{' '}
                         · {selectedSlot}
                       </span>
                     </div>
                     <div className="flex justify-between gap-4 pt-2 border-t border-[#E5ECFD]">
                       <span className="text-[#4B5563]">Published OPD Fee</span>
-                      <span className="font-mono font-bold text-[#011139]">
+                      <span className="font-bold text-[#011139]">
                         ₹{activeDoctor.consultationFee}
                       </span>
                     </div>
@@ -275,7 +275,7 @@ export function AppointmentSection({
                           </p>
                           <p className="text-xs text-[#4B5563] truncate mt-0.5">
                             {activeDoctor.role[language]} ·{' '}
-                            <span className="font-mono font-semibold text-[#011139]">
+                            <span className="font-semibold text-[#011139]">
                               ₹{activeDoctor.consultationFee}
                             </span>
                           </p>
@@ -338,7 +338,7 @@ export function AppointmentSection({
                                 </p>
                                 <p className="text-xs text-[#4B5563] truncate">
                                   {doc.role[language]} ·{' '}
-                                  <span className="font-mono font-semibold text-[#011139]">
+                                  <span className="font-semibold text-[#011139]">
                                     ₹{doc.consultationFee}
                                   </span>
                                 </p>
@@ -380,7 +380,7 @@ export function AppointmentSection({
                             <span className="block text-[11px] opacity-75">
                               {day.weekday}
                             </span>
-                            <span className="block text-sm font-bold font-mono mt-0.5">
+                            <span className="block text-sm font-bold mt-0.5">
                               {day.dayNum}
                             </span>
                           </button>
@@ -401,7 +401,7 @@ export function AppointmentSection({
                             key={slot}
                             type="button"
                             onClick={() => setSelectedSlot(slot)}
-                            className={`py-2 rounded-xl border font-mono text-xs font-semibold transition-colors cursor-pointer ${
+                            className={`py-2 rounded-xl border text-xs font-semibold transition-colors cursor-pointer ${
                               active
                                 ? 'bg-[#011139] border-[#011139] text-white'
                                 : 'bg-white border-[#E5ECFD] text-[#011139] hover:border-[#0145F0]/50'

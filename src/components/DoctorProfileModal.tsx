@@ -100,19 +100,19 @@ export function DoctorProfileModal({
         <div className="px-5 py-4 sm:px-6 sm:py-5 space-y-4 overflow-y-auto">
           <div className="grid grid-cols-3 gap-3">
             <div className="rounded-2xl bg-[#F5F7FC] border border-[#E5ECFD] p-3.5 text-center">
-              <p className="font-mono tabular-nums text-lg font-bold text-[#011139]">
+              <p className="tabular-nums text-lg font-bold text-[#011139]">
                 {doctor.experienceYears} yrs
               </p>
               <p className="text-xs text-[#4B5563] mt-0.5">{labels.exp[language]}</p>
             </div>
             <div className="rounded-2xl bg-[#F5F7FC] border border-[#E5ECFD] p-3.5 text-center">
-              <p className="font-mono tabular-nums text-lg font-bold text-[#011139]">
+              <p className="tabular-nums text-lg font-bold text-[#011139]">
                 ₹{doctor.consultationFee}
               </p>
               <p className="text-xs text-[#4B5563] mt-0.5">{labels.opdFee[language]}</p>
             </div>
             <div className="rounded-2xl bg-[#F5F7FC] border border-[#E5ECFD] p-3.5 text-center">
-              <p className="font-mono tabular-nums text-lg font-bold text-[#011139]">
+              <p className="tabular-nums text-lg font-bold text-[#011139]">
                 ₹{doctor.followUpFee}
               </p>
               <p className="text-xs text-[#4B5563] mt-0.5">{labels.followFee[language]}</p>
@@ -149,7 +149,7 @@ export function DoctorProfileModal({
               <ShieldCheck className="w-4 h-4" />
               <span>{labels.council[language]}</span>
             </div>
-            <p className="font-mono text-sm font-bold text-[#011139]">
+            <p className="text-sm font-bold text-[#011139]">
               {doctor.registrationNumber}
             </p>
             <p className="text-xs text-[#4B5563]">{doctor.councilName[language]}</p>

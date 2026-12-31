@@ -120,15 +120,15 @@ export function ClinicFooter({ language }: ClinicFooterProps) {
           </h3>
 
           <div className="space-y-2 text-xs text-slate-300 leading-relaxed">
-            <p className="font-mono text-white">{CLINIC_INFO.phone}</p>
+            <p className="text-white">{CLINIC_INFO.phone}</p>
             <p>{CLINIC_INFO.email}</p>
             <p>{CLINIC_INFO.addressLine[language]}</p>
-            <p className="font-mono text-[#CCD0FF]">
+            <p className="text-[#CCD0FF]">
               Reg. {CLINIC_INFO.mceaReg}
             </p>
             <p>
               24×7 Emergency:{' '}
-              <span className="font-mono text-white">
+              <span className="text-white">
                 {CLINIC_INFO.emergencyPhone}
               </span>
             </p>

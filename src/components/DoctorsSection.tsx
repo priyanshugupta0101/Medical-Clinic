@@ -235,7 +235,7 @@ export function DoctorsSection({
                     <p className="text-xs sm:text-[13px] text-slate-300 leading-snug pt-0.5">
                       {doc.qualification}
                     </p>
-                    <p className="text-[11px] font-mono text-slate-400 pt-0.5">
+                    <p className="text-[11px] text-slate-400 pt-0.5">
                       {doc.registrationNumber}
                     </p>
                     <div className="pt-1.5 flex items-center gap-2 text-xs text-slate-200">
@@ -252,7 +252,7 @@ export function DoctorsSection({
                     <span className="block text-[10px] uppercase tracking-wider text-slate-400">
                       {copy.feeLabel[language]}
                     </span>
-                    <span className="font-mono tabular-nums font-bold text-base text-white">
+                    <span className="tabular-nums font-bold text-base text-white">
                       ₹{doc.consultationFee}
                     </span>
                   </div>
