@@ -14,9 +14,11 @@ import { FaqSection } from './components/FaqSection';
 import { GallerySection } from './components/GallerySection';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
+import { MapSection } from './components/MapSection';
 import { RateCardSection } from './components/RateCardSection';
 import { ReviewsSection } from './components/ReviewsSection';
 import { ServicesSection } from './components/ServicesSection';
+import { SocialLinksSection } from './components/SocialLinksSection';
 import { DoctorProfile, LanguageCode } from './types/clinic';
 
 export default function App() {
@@ -84,6 +86,10 @@ export default function App() {
           language={language}
           preselectedDoctorId={preselectedDoctorId}
         />
+
+        <SocialLinksSection language={language} />
+
+        <MapSection language={language} />
       </main>
 
       <ClinicFooter language={language} />

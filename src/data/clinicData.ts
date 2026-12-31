@@ -115,6 +115,12 @@ export const CLINIC_INFO = {
   phone: '+91 20 2553 4820',
   emergencyPhone: '+91 20 2553 4899',
   email: 'care@aayushclinicpune.example.in',
+  instagramHandle: '@aayushclinic.pune',
+  instagramUrl: 'https://www.instagram.com/aayushclinic.pune',
+  googleProfileUrl:
+    'https://www.google.com/search?q=Aayush+Integrated+Clinic+FC+Road+Pune',
+  googleReviewUrl:
+    'https://www.google.com/search?q=Aayush+Integrated+Clinic+FC+Road+Pune#lrd',
   mceaReg: 'MH-PUN-CE-2026-04189',
   grievanceOfficer: 'Mrs. Madhuri Joshi · +91 20 2553 4855',
   supervisingAuthority: 'Pune Municipal Corporation Health Dept. · Helpline 104',
