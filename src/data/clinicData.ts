@@ -10,6 +10,8 @@ import {
 
 export const HERO_CLINIC_IMAGE =
   '/src/assets/images/hero_clinic_interior_1798403852504.jpg';
+export const HERO_DOCTOR_CUTOUT =
+  '/src/assets/images/hero_doctor_cutout.png';
 export const LAB_SUITE_IMAGE =
   '/src/assets/images/lab_diagnostics_suite_1798403853489.jpg';
 export const CONSULTATION_ROOM_IMAGE =
